@@ -1,4 +1,5 @@
- 
+<img src="img.png">
+
 STIWK3014 REAL-TIME PROGRAMMING
 
 Individual Assignment (20%)
