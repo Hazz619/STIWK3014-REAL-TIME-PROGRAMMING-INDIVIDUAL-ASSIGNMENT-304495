@@ -11,6 +11,8 @@ Title: University Course Registration System using Concurrent Collections and Pa
 Scenario
 During the add/drop period, the university experiences a high volume of registi'ation activities, with approximately 5,000 students accessing the system simultaneously to add, drop, or update their course enrollments. To maintain system efficiency and i'esponsiveness, the university plans to utilize Java's Concurrent Collections and Pai'allel Streams for processing i'egistration data. 
 As a software developer, you are requii'ed to develop a Java application that manages course i'egistration recoi'ds and pei’foi’ins concurrent data analysis using these technologies.
+
+
 Task 1: Concurrent List (4 Marks)
 « Using CopyOnWriteArrayList, perform the following:
 «  Add at least 50 course registration records.
